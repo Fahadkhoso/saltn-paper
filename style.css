@@ -1,0 +1,87 @@
+*{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(23, 17, 17);
+}
+header{
+    
+    border: 2px solid rgba(255, 251, 251, 0.121);
+    height: 20px;
+    list-style: none;
+    margin-top: 0;
+    position: fixed;
+    width: 100%;
+
+}
+ul{
+    display: flex; /* flex enable */
+    align-items: center; /* vertical center */
+    justify-content: space-evenly; /* equal gap between items */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ul li{
+    color: white;
+}
+button{
+    border: 2px solid white;
+    color: white;
+        background: transparent; /* transparent rakha highlight ke liye */
+    padding: 5px 15px;
+    border-radius: 15px;
+     cursor: pointer;
+     margin-bottom: 20px;
+}
+img{
+    height: 100px;
+    width: auto;
+}
+#b1{
+        border: 2px solid white;
+    color: white;
+        background: transparent; /* transparent rakha highlight ke liye */
+    padding: 5px 15px;
+    border-radius: 15px;
+     cursor: pointer;
+     background-color: red;
+     margin-bottom: 20px;
+}
+#img1{
+    width: 100%;
+    height: auto;
+}
+.headings {
+    text-align: center;
+}
+
+.orders {
+    display: flex;
+    justify-content: space-around; /* gap equal karega */
+    flex-wrap: wrap; /* small screen pe wrap ho jayega */
+    margin-top: 20px;
+    gap: 20px; /* har item ke beech ka space */
+}
+
+.o1 {
+    display: flex;
+    flex-direction: row; /* image upar, button neeche */
+    align-items: center; /* horizontal center */
+    gap: 10px;
+}
+
+.o1 img {
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+}
+
+#hb {
+    cursor: pointer;
+    border: 1px solid white;
+    padding: 8px 15px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
